@@ -10,6 +10,7 @@
  */
 
 import React, { useEffect, useRef } from 'react';
+import MediumPilotLogo from '../assets/icons/medium.png'; // Import MediumPilot logo
 
 /**
  * Footer Component
@@ -70,6 +71,19 @@ export default function Footer() {
             className="nav-link text-sm font-medium text-slate-700"
           >
             Discord
+          </a>
+
+          {/* MediumPilot Logo */}
+          <a
+            href="https://mediumpilot.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src={MediumPilotLogo}
+              alt="MediumPilot Logo"
+              className="w-6 h-6"
+            />
           </a>
         </div>
       </div>
